@@ -1,0 +1,25 @@
+{
+  "definition_id": "PROTO-0001",
+  "definition_slots": {
+    "kind": "symbol"
+  },
+  "definition_statement": "κ = 刚度；K系列、挂谷、后去中心化通用。",
+  "source_anchor": {
+    "path": "docs/SYMBOL-TABLE-v0.1.md",
+    "commit": "f3b60bade938138f6b0349a72acad097ee805c4f",
+    "quote": "$\\kappa$ = 刚度"
+  },
+  "protocol_version": "0.1.0",
+  "signed_by": null,
+  "refutation_shape": [
+    "quote not found in canonical source at pinned commit => REJECT_REFUTATION",
+    "unauthorised direction-layer edit => REVERSAL / version bump required"
+  ],
+  "history": [
+    {
+      "timestamp": "2026-12-05T21:26:00+08:00",
+      "event": "registered",
+      "actor": "registrar"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "definition_id": "PROTO-0003",
+  "definition_slots": {
+    "kind": "axiom"
+  },
+  "definition_statement": "A1 信息守恒；方向层原文，agent 只读。",
+  "source_anchor": {
+    "path": "docs/AXIOM-BASE-v0.1.md",
+    "commit": "f3b60bade938138f6b0349a72acad097ee805c4f",
+    "quote": "A1 信息守恒"
+  },
+  "protocol_version": "0.1.0",
+  "signed_by": "cangzeng (taskbook 2026-12-05)",
+  "refutation_shape": [
+    "quote not found in canonical source at pinned commit => REJECT_REFUTATION",
+    "unauthorised direction-layer edit => REVERSAL / version bump required"
+  ],
+  "history": [
+    {
+      "timestamp": "2026-12-05T21:26:00+08:00",
+      "event": "registered",
+      "actor": "registrar"
+    }
+  ]
+}
